@@ -4,13 +4,9 @@
 
 <img width="368" height="368" alt="77bc88f6fca18ba3cd45646a1619be00" src="https://github.com/user-attachments/assets/0dc58241-2cfc-4b8d-b84e-ef9aeab01917" />
 
-
-<!--
-**Nick383-hi/Nick383-hi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <details> <summary>ꪀꪖꪑꫀ</summary>Madoka magica,fnaf,Dexter,Welcome home,Genshin impact,Honkai star rail,eddsworld,Bfdi,South park,IHNMAIMS,COD</details>
 
-<details> <summary>⨍ɑׁׅ֮᥎꫶ׁׅ ᝯׁhׁׅ֮ɑׁׅ֮ꭈׁׅɑׁׅ֮ᝯׁtׁׅꫀׁׅܻꭈׁׅ꯱ׁׅ֒</summary>Dexter,Homura,Leafy,Makarov,Aha,Dainsleif,Furina,Ronova,Tord,AM,Kyle</details>
+<details> <summary>⨍ɑׁׅ֮᥎ׁׅ ᝯׁhׁׅ֮ɑׁׅ֮ꭈׁׅɑׁׅ֮ᝯׁtׁׅꫀׁׅܻꭈׁׅ꯱ׁׅ֒</summary>Dexter,Homura,Leafy,Makarov,Aha,Dainsleif,Furina,Ronova,Tord,AM,Kyle</details>
 
 <details> <summary>ƙׁׅ֑ꪱׁׅꪀׁׅ</summary>Dexter,Homura,Leafy,Furina,Oikawa</details>
 
