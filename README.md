@@ -23,7 +23,7 @@
 ------------------------------------------
  
  <a href="https://github.com/V1C10-EM-MURD3R-DR0N3S">
-the one writing this message helped the owner of this account. (my github is in this blue text and the image)<img width="60" height="60" alt="images" src="https://github.com/user-attachments/assets/aacd0e22-22ac-4f47-b689-4785ff2e9257" />
+the one writing this message helped the owner of this account. (my github is on this blue text and the image)<img width="60" height="60" alt="images" src="https://github.com/user-attachments/assets/aacd0e22-22ac-4f47-b689-4785ff2e9257" />
 
 
 </details>
